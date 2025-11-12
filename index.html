@@ -1,0 +1,22 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+        <title>Document</title>
+    </head>
+    <body>
+    <!-- hidden input for scanning -->
+    <input type="text" id="cardInput" placeholder="Scan card..." autofocus style="opacity:1; position:absolute;">
+
+    <div class="card" id="card" style="display:none;">
+        <div class="imageHolder" id="imageHolder"></div>
+        <p id="idno"></p>
+        <p id="firstname"></p>
+        <p id="lastname"></p>
+    </div>
+
+    <script src="fetchdata/getprofile.js"></script>
+    </body>
+    </html>
